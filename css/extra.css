@@ -5,11 +5,10 @@ img{object-fit:cover}
 /* ===== v2: 緑・ADM のコンセプト ===== */
 html:root{--background:#e7f2dc;--foreground:#123b22;--band-dark:#1f5a32;--on-band-dark:#eef7e6;--primary:#2f7a3d;--primary-foreground:#d6eb9c;--accent:#2f6f3a;--accent-foreground:#fff;--muted:#f1f8ea;--muted-foreground:#3c5a43;--border:#8fb58f;--surface:#f3f9ee;--navy:#1d4a2a;--deep-blue:#164226}
 html:root:where(:has(#hero)){--background:#eef5dc;--primary-foreground:#d6eb9c;--season-petal:#d6eb9c;--season-leaf:#2f7a3d;--season-soft:#e2efc6;--season-emphasis:#2d6a1f}
-html:root[data-season=spring]{--background:#eaf5e0;--primary:#3d8b45;--band-dark:#245e33;--primary-foreground:#cfe9a8;--season-petal:#cfe9a8;--season-leaf:#2f7a3d;--season-soft:#ddefc9;--season-emphasis:#2f6f2a}
-html:root[data-season=summer]{--background:#e0f2e6;--primary:#1f7a4d;--band-dark:#145238;--primary-foreground:#bfe6b0;--season-petal:#bfe6b0;--season-leaf:#1f7a4d;--season-soft:#cfeccf;--season-emphasis:#1b6a3e}
-html:root[data-season=autumn]{--background:#eef0d8;--primary:#5d7a2a;--band-dark:#3f5520;--primary-foreground:#dfe39a;--season-petal:#dfe39a;--season-leaf:#5d7a2a;--season-soft:#e6e9bf;--season-emphasis:#4f6a1e}
-html:root[data-season=winter]{--background:#e3efec;--primary:#3e6f5c;--band-dark:#284b3f;--primary-foreground:#cfe3d6;--season-petal:#cfe3d6;--season-leaf:#3e6f5c;--season-soft:#d6e8df;--season-emphasis:#335f4d}
-.season-picker__dot--spring{background:#3d8b45}.season-picker__dot--summer{background:#1f7a4d}.season-picker__dot--autumn{background:#5d7a2a}.season-picker__dot--winter{background:#3e6f5c}
+/* 季節による配色の切り替えはしない(緑に統一)。季節の選択ボタンも置かない */
+.season-picker{display:none!important}
+html:root{--sun:#b9dc8a;--season-petal:#d6eb9c}
+.season-art--autumn{fill:#b9dc8a}
 .g1-price__campaign-big{color:var(--season-emphasis)}
 #hero .g1-hero__lead{background:#0f2e1ab0}
 #hero .g1-hero__h1{text-shadow:0 2px 0 var(--foreground),0 4px 12px #0f2e1a73}
